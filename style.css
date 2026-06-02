@@ -1,0 +1,36 @@
+#titulo {
+
+     color: green;
+
+}
+
+
+
+button {
+
+    background-color: greenyellow;
+
+    color: black;
+}
+
+
+#numeroActual {
+
+    font-size: 40px;
+
+    margin: 20px;
+
+}
+
+
+body {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+}

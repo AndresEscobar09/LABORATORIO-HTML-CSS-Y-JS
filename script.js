@@ -11,16 +11,21 @@ buttonA.addEventListener("click", function(){
     contador ++;
     texto.innerHTML = contador;
     if (contador === 10){
-    document.getElementById('texto').style.color="blue"
-}
+        texto.style.color = "blue";
+    }else{
+        texto.style.color = "black"
+    }
+
 });
 
 buttonD.addEventListener("click", function(){
     contador --;
     texto.innerHTML = contador;
     if (contador === 10){
-    document.getElementById('texto').style.color="blue"
-}
+        texto.style.color = "blue";
+    }else{
+        texto.style.color = "black";
+    }
 });
 
 
